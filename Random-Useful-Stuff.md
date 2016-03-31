@@ -14,3 +14,4 @@
   * [Flask Mega-Tutorial](http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
   * [Discover Flask](https://github.com/realpython/discover-flask)
 * SSH into heroku: `heroku run bash`
+* [Undo or Edit a Commit Already Pushed to a Remote Repository](http://christoph.ruegg.name/blog/git-howto-revert-a-commit-already-pushed-to-a-remote-reposit.html)
