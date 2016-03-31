@@ -3,13 +3,13 @@
   * Communication: [Code the Change - Slack](http://codethechange.slack.com)
 
 
-### Getting Started
+### Setup Instructions
 All of the commands should be run via Terminal (Mac) or Command Prompt / Git Bash (Windows). For Windows, sometimes it is more convenient to use one over the other, and I have indicated as such in these instructions.
 
 1. Create GitHub and Heroku accounts, and request access from Chris Yeh (chrisyeh@stanford.edu). Ask Chris for invite to Slack group.
-2. Install Python 2.7 (with pip).
+2. Install [Python 2.7](https://www.python.org/) (with pip).
   * Mac: Python is likely already installed. (Check by typing `pip` in Terminal.) If `pip` isn't already installed, run `sudo easy_install pip`
-  * Windows: be sure to [add Python to your PATH](http://superuser.com/questions/143119/how-to-add-python-to-the-windows-path).
+  * Windows: After installation, be sure to [add Python to your PATH](http://superuser.com/questions/143119/how-to-add-python-to-the-windows-path).
   * Make sure that the path to Python's installation directory contains no spaces. Otherwise bad things will happen.
 3. Install git, and clone this repository.
   * Mac: git is likely already installed. (Check by typing `git` in Terminal.)
@@ -24,7 +24,7 @@ All of the commands should be run via Terminal (Mac) or Command Prompt / Git Bas
   * Add Heroku as a remote server for git: `git remote add heroku git@heroku.com:copyright-license.git`
   * Upload your SSH key to Heroku: `heroku keys:add`
     * Windows: If you don't have an SSH key yet, use Git Bash to [create a SSH key](https://confluence.atlassian.com/bitbucketserver/creating-ssh-keys-776639788.html)
-  * Test that you can push to Heroku: `git push heroku master`
+  * Test that you can push to Heroku: `git push heroku master`. It should say `Everything up-to-date`.
 7. Set up your virtualenv
   * Make sure your current directory is `../copyright-license`
   * Create the virtual environment: `virtualenv env`
@@ -35,7 +35,7 @@ All of the commands should be run via Terminal (Mac) or Command Prompt / Git Bas
   * Install the required Python packages into the virtual environment: `pip install -r requirements.txt`
     * Mac: add `sudo` in front if it doesn't work
   * You can now deactivate the virtual environment: `deactivate`
-  * For more information on how virtualenv works, check out the links under *Random Useful Stuff*
+  * For more information on how virtualenv works, check out the links under [Random Useful Stuff](https://github.com/chrisyeh96/copyright-license/wiki/Random-Useful-Stuff)
 8. Set up appropriate configuration variables
   * Option 1 (__Recommended__)
     * Open Terminal / Command Prompt in the project folder
