@@ -15,3 +15,4 @@
   * [Discover Flask](https://github.com/realpython/discover-flask)
 * SSH into heroku: `heroku run bash`
 * [Undo or Edit a Commit Already Pushed to a Remote Repository](http://christoph.ruegg.name/blog/git-howto-revert-a-commit-already-pushed-to-a-remote-reposit.html)
+  * Useful if you accidentally committed `config.py` with the actual private keys
