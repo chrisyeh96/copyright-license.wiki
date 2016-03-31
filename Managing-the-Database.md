@@ -2,10 +2,10 @@
   1. Open Terminal / Command Prompt in the project folder
   2. Start a Heroku python shell: `heroku run python`
   3. Import the database and its tables. e.g.:
-    * `from copyright import app`
-    * `from copyright.models import db, LicenseTerms, PaymentAmount, LicenseReceipt`
+    * `from copyright import app, db`
+    * `from copyright.models import Image, User, License, Receipt`
   4. Run the appropriate database commands, e.g.:
-    * `someItemToDelete = LicenseTerms.query.get(1)`
+    * `someItemToDelete = License.query.get(1)`
     * `db.session.delete(someItemToDelete)`
   5. To commit any changes to the database: `db.session.commit()`
 * Accessing the database through a GUI (Windows or Mac)
@@ -36,4 +36,4 @@
     * `from copyright import db`
     * `db.create_all()`
   6. You should be good to go! Try running `heroku local`
-  7. Remember to revert back to the original config variables before commiting to git.
+  7. Remember to revert back to the original config variables before committing to git.
