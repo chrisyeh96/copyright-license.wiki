@@ -25,7 +25,7 @@
   1. Make sure you are in the virtual environment
   2. Make appropriate changes to the `models.py` file, which defines the database structure
   3. Run the migration: `python manage.py db migrate`
-    * You may need to set `SQLALCHEMY_DATABASE_URI` in `config.py` to the actual database URL `postgres://...` which you can find in the .env file. Just remember to set `SQLALCHEMY_DATABASE_URI` back to `os.environ.get('DATABASE_URL')` before you commit.
+    * You may need to set `SQLALCHEMY_DATABASE_URI` in `config.py` to the actual database URL `postgres://...` which you can find in the `.env` file. Just remember to set `SQLALCHEMY_DATABASE_URI` back to `os.environ.get('DATABASE_URL')` before you commit.
   4. Apply the upgrades to the actual database: `python manage.py db upgrade`
   5. You may need to run the migration on Heroku as well: `heroku run python manage.py db upgrade`
 * Using a local database
