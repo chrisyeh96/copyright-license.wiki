@@ -40,5 +40,6 @@
 5. In python, run the following commands:
   * `from copyright import db`
   * `db.create_all()`
+  * If you want to reset the database, you can also run `db.drop_all()`
 6. You should be good to go! Try running `heroku local`
 7. Remember to revert back to the original config variables before committing to git.
