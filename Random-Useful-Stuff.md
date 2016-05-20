@@ -20,6 +20,9 @@
 * [Blueprints Tutorial](http://exploreflask.readthedocs.io/en/latest/blueprints.html)
 * [How to access app.config in a blueprint?](http://stackoverflow.com/questions/18214612/how-to-access-app-config-in-a-blueprint)
 
+### SQLAlchemy Tutorial
+* [Python SQLAlchemy Tutorial by Python Central] (http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/)
+
 ### Miscellaneous
 * SSH into heroku: `heroku run bash`
 * [Undo or Edit a Commit Already Pushed to a Remote Repository](http://christoph.ruegg.name/blog/git-howto-revert-a-commit-already-pushed-to-a-remote-reposit.html)
