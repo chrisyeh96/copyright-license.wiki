@@ -28,6 +28,7 @@ All of the commands should be run via Terminal (Mac) or Command Prompt / Git Bas
 7. Set up your virtualenv
   * Make sure your current directory is `../copyright-license`
   * Create the virtual environment: `virtualenv env`
+    * For a "leaner" virtual env, you can try this command instead: `virtualenv --system-site-packages --no-wheel --no-setuptools env` which will enable to the env to access globally installed packages and avoid installing the `wheel` and `setuptools` packages
   * Activate the virtual environment
     * Windows (using Git Bash): `source env/Scripts/activate`
     * Windows (using Command Prompt): `env\Scripts\activate`
