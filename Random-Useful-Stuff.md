@@ -20,8 +20,14 @@
 * [Blueprints Tutorial](http://exploreflask.readthedocs.io/en/latest/blueprints.html)
 * [How to access app.config in a blueprint?](http://stackoverflow.com/questions/18214612/how-to-access-app-config-in-a-blueprint)
 
+### Building a User Login System
+* [Intro to Flask: Signing In and Out](https://code.tutsplus.com/tutorials/intro-to-flask-signing-in-and-out--net-29982)
+  * NOTE: uses slightly out-dated versions of different Python packages, but main concepts are still the same
+* [Adding Sign Up Form using Bootstrap 3 and Flask-WTF](http://pythonthusiast.pythonblogs.com/230_pythonthusiast/archive/1315_flask_biography_tutorial_part_vi__adding_sign_up_form_using_bootstrap_3_and_flask-wtf.html)
+  * Useful snippet for integrating Bootstrap with a WTForm
+
 ### SQLAlchemy Tutorial
-* [Python SQLAlchemy Tutorial by Python Central] (http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/)
+* [Python SQLAlchemy Tutorial by Python Central](http://pythoncentral.io/introductory-tutorial-python-sqlalchemy/)
 
 ### Miscellaneous
 * SSH into heroku: `heroku run bash`
